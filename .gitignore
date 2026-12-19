@@ -1,0 +1,17 @@
+# R
+.Rhistory
+.RData
+.Rproj.user
+*.Rproj
+
+# Shiny
+rsconnect/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Entorno renv
+renv/library/
+renv/staging/
+renv/cache/
